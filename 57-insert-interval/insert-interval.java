@@ -33,13 +33,12 @@ class Solution {
                 i++;
                 break;
             }
-            else if(in[i][0]<=n[0]&&in[i][1]>=n[1]){
+            else if(in[i][0]<=n[0]&&in[i][1]>=n[1]){// new start and end in between curr
                 arr.add(new int[]{in[i][0],in[i][1]});
                 i++;
                 break;
             }
         }
-        // System.out.println("shreya");
         if(i==in.length){
             arr.add(new int[]{n[0],n[1]});
         }
@@ -57,13 +56,11 @@ class Solution {
                 a.add(new int[]{arr.get(i)[0],arr.get(i)[1]});
             }
         }
-        // System.out.println("g");
         int r[][] = new int[a.size()][2];
         for(i = 0;i<a.size();i++){
             r[i][0] = a.get(i)[0];
             r[i][1] = a.get(i)[1];
         }
-        // System.out.println("sd");
         return r;
     }
 }
